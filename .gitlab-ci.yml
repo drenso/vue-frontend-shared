@@ -11,22 +11,22 @@ workflow:
 include:
   # Prepare
   - project: 'intern/runner-templates'
-    ref: "18.1"
+    ref: "18.2"
     file: '/npm/install-js-dependencies.yml'
 
   # Lint
   - project: 'intern/runner-templates'
-    ref: "18.1"
+    ref: "18.2"
     file: '/ts/tslint.yml'
 
   # Build
   - project: 'intern/runner-templates'
-    ref: "18.1"
+    ref: "18.2"
     file: '/npm/build-prod.yml'
 
   # Publish
   - project: 'intern/runner-templates'
-    ref: '18.1'
+    ref: '18.2'
     file: '/npm/publish.yml'
 
 install-js-dependencies:
